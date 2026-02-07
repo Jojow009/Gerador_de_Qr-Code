@@ -1,0 +1,91 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: #34db70;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    transition: 0.2s ease-in-out;
+    width: 100%;
+    max-width: 450px;
+}
+
+#qr-header {
+    text-align: center;
+}
+
+#qr-header h1 {
+    font-size: 25px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+#qr-header p {
+    font-size: 14px;
+    color: #666;
+}
+
+.form {
+    width: 100%;
+}
+
+#qr-input {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+#qr-btn {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 16px;
+    color: #fff;
+    background: #34db70;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#qr-btn:hover {
+    background: #2cb35d;
+}
+
+#qr-code {
+    display: flex;
+    opacity: 0; /* Começa escondido */
+    pointer-events: none;
+    padding: 20px 0;
+    justify-content: center;
+    transition: opacity 0.5s ease;
+}
+
+/* Quando o container tiver a classe .active, mostramos o QR Code */
+.container.active #qr-code {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+#qr-code img {
+    width: 170px;
+}
